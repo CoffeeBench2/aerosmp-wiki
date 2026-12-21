@@ -16,7 +16,7 @@ Premium **and** offline players are both welcome — one address, everyone gets 
 coffeeaerosmp.duckdns.org
 ```
 
-**[Live server status →](status)** · **[Join the Discord →](https://discord.gg/AnFUh5vTz6)**
+**[Live server status →](status)** · **[Join the Discord →](https://discord.gg/AnFUh5vTz6)** · **[Shop →](shop)**
 
 > [!success] New in 3.3.0: Aero Radio
 > Radios are live with five stations: Lofi, Christmas, Mall, Chill Pop and song requests.

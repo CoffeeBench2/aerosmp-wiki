@@ -205,8 +205,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Shop: https://coffeebench2.github.io/aero-store/
+        Discord: https://discord.gg/AnFUh5vTz6
+        Server status: https://coffeebench2.github.io/aerosmp-wiki/status
     layout:
       position: footer
       priority: 50
