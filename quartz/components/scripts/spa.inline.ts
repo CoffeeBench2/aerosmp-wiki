@@ -8,12 +8,15 @@ const NODE_TYPE_ELEMENT = 1
 let announcer = document.createElement("route-announcer")
 const isElement = (target: EventTarget | null): target is Element =>
   (target as Node)?.nodeType === NODE_TYPE_ELEMENT
+// The wiki shares coffeebench2.github.io with other sites (the store lives at /aero-store/). A link there is the
+// same origin but NOT a wiki page, so it must load normally instead of being swapped into the wiki.
+const WIKI_BASE = "/aerosmp-wiki/"
 const isLocalUrl = (href: string) => {
   try {
     const url = new URL(href)
-    if (window.location.origin === url.origin) {
-      return true
-    }
+    if (window.location.origin !== url.origin) return false
+    if (window.location.pathname.startsWith(WIKI_BASE) && !url.pathname.startsWith(WIKI_BASE)) return false
+    return true
   } catch (e) {}
   return false
 }
