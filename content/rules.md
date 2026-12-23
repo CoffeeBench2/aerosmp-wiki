@@ -33,8 +33,8 @@ much rather fix it, and people who report get credit rather than a ban.
 
 ## 3. PvP and combat
 
-PvP is **on**. If you don't want a fight, don't start one and don't linger where
-one is happening.
+**Only fight players who agreed to it.** Ask in chat first and wait for a yes. The server
+doesn't block hits, so attacking someone who didn't agree is on you, and staff will act on it.
 
 > [!warning] Combat logging is enforced by the server
 > Disconnect while combat-tagged and you **die**, dropping your items where the
