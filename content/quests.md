@@ -4,17 +4,30 @@ title: Quests
 
 # Quests
 
-**There's no quest book in Season 3 at launch.** The Season 2 book was built around
-that season's mod list, and Season 3 ships a different set of mods.
+Season 3 has a quest book. It shows you what to do next, from your first shaft to
+ships that fly themselves.
 
-If a Season 3 quest book arrives, it'll be announced in
-**[Discord](https://discord.gg/AnFUh5vTz6)** and this page will be updated.
+## Opening the book
 
----
+- Type `/ftbquests open_book`, or
+- open your inventory and click the **book icon** at the top left
 
-## Looking for direction in the meantime?
+New here? Type `/start`: it flies you to open land, then shows you your starter kit,
+claiming and the book.
 
-- **[[create-basics]]** — the shortest path from "just spawned" to your first machine
-- **[[progression]]** — advancements now count toward your level, so working through
-  the advancement tree *is* the progression: every level adds land and mails you a reward
-- **[[airships]]** — where it's all heading
+## How it is laid out
+
+| Part | What is in it |
+|---|---|
+| **Start Here** | Your first day, server commands, things to do besides building |
+| **Early Game** | Andesite machines, your first airship, the kitchen |
+| **Mid Game** | Brass, trains, fuel, cars, submarines, cannons |
+| **End Game** | Steel, helicopters, autopilots |
+
+Hover over a chapter to see what opens it. Several are open at once, so pick the one you like.
+
+## Good to know
+
+- Most quests complete by themselves when you make the item
+- Rewards are mostly XP. The book is a guide, you don't need it to level up
+- Your team shares its progress

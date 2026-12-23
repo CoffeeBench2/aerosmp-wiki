@@ -34,7 +34,7 @@ they wait in the mail until you claim them. See [[economy]].
 ## Why can't I /tpa?
 
 It's **switched off for Season 3** — it's a world to cross, not skip. `/spawn`,
-`/home` (to your bed), `/rtp` (random wilderness teleport, every 15 minutes) and
+`/home` (to your bed), `/rtp` (random wilderness teleport, every 10 minutes) and
 `/back` (to where you died, every 3 minutes) work. See [[commands]].
 
 ## Why do I have to stand still during `/rtp`?
@@ -85,8 +85,8 @@ was. Don't combat log.
 
 ## Is there a quest book?
 
-Not in Season 3 at launch. If that changes it'll be announced in
-**[Discord](https://discord.gg/AnFUh5vTz6)**.
+Yes. Open your inventory and click the book at the top left, or type
+`/ftbquests open_book`. See [[quests]].
 
 ## Can I play in VR?
 

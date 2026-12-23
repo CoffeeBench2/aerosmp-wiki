@@ -15,7 +15,7 @@ across. These are the ways to jump:
 |---|---|---|
 | `/spawn` | Back to world spawn | 1 minute |
 | `/home` | To your bed / respawn point | 5 minutes |
-| `/rtp` | Random teleport into the wilderness (Overworld only) | 15 minutes |
+| `/rtp` | Random teleport into the wilderness (Overworld only) | 10 minutes |
 | `/back` | Back to where you died or last teleported from (within 5 minutes) | 3 minutes |
 
 `/tpa` and warps are **switched off** for Season 3 — you can't teleport to other
@@ -32,8 +32,8 @@ None of these work while you're **combat-tagged** — see below.
 
 ### About `/rtp`
 
-It drops you between **1,500 and 10,000 blocks** out — far enough to be somewhere
-nobody has been, close enough to get home.
+It drops you on open land far from other bases, often **10,000 blocks** from spawn or more.
+New players get a few extra tries without the wait: type `/start`.
 
 **Stand perfectly still** from the moment you type it until you arrive. The server is
 preparing your destination and needs you parked while it does; moving cancels it. If

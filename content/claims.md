@@ -19,9 +19,14 @@ does **not** protect the ground under it.
 
 ## Land claims (FTB Chunks)
 
-Open the map with **`M`** and click chunks to claim them.
+1. Press **`M`** to open the map
+2. Press **`C`** to open the claim screen
+3. Hold the **left mouse button** and drag over the chunks you want
 
-- You start with **5 chunks**, and gain **2 more every level**, up to **150** —
+The right mouse button gives chunks back.
+
+- You start with **5 chunks**, and gain **2 more every level**. From level 16 each
+  level gives more than the last, up to **1,500** at level 30 —
   see [[progression]]. Pick your first five carefully
 - Claims are **full-height columns** — from bedrock to sky. There is no such
   thing as claiming "just the surface"

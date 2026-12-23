@@ -32,8 +32,9 @@ The sidebar's **Playtime** row shows your Season 3 time.
 
 ## What levels give you
 
-**More land.** You start with **5 claimable chunks**, and every level adds **2 more**,
-up to **150**. Level 10 means 23 chunks; level 20 means 43. See [[claims]].
+**More land.** You start with **5 claimable chunks**, and every level adds **2 more**.
+Level 10 means 23 chunks. From level 16 each level gives more than the last, up to
+**1,500** at level 30. See [[claims]].
 
 **A reward for every level**, delivered to your **mailbox** (`/mail`) with a ping
 when it arrives. Every **5th level** is a milestone and comes with bonus items —
