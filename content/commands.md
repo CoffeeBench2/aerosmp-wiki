@@ -98,7 +98,7 @@ server up?", "what's my level?" — and it answers straight away.
 - **The Nether opens 24 hours after launch** (Wednesday 8 October, 18:30 IST). Until
   then portals won't take you there
 - **The End is closed**
-- **PvP is on**
+- **PvP only if both players agree** (see [[rules]])
 - **Combat logging is punished** — a hit tags you for **30 seconds**. Disconnect while
   tagged and you die, with your items dropping where the fight was
 - **Idle for 10 minutes** and you're sent to the lobby — see [[progression]]
