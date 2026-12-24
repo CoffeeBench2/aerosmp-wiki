@@ -205,9 +205,10 @@ plugins:
     enabled: true
     options:
       links:
-        Shop: https://coffeebench2.github.io/aero-store/
+        Website: https://ccasmp.com/
+        Shop: https://shop.ccasmp.com/
         Discord: https://discord.gg/AnFUh5vTz6
-        Server status: https://coffeebench2.github.io/aerosmp-wiki/status
+        Server status: https://wiki.ccasmp.com/status
     layout:
       position: footer
       priority: 50
