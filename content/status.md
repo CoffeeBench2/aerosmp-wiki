@@ -10,12 +10,12 @@ Live, straight from the server. This updates every 30 seconds while the page is 
   <div style="font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;opacity:0.6;">Coffee's Aero SMP</div>
   <div id="aero-state" style="font-size:1.6rem;font-weight:700;margin:0.35rem 0;">Checking…</div>
   <div id="aero-players" style="font-size:1.05rem;opacity:0.85;"></div>
-  <div style="margin-top:0.9rem;font-family:monospace;font-size:0.95rem;">coffeeaerosmp.duckdns.org</div>
+  <div style="margin-top:0.9rem;font-family:monospace;font-size:0.95rem;">play.ccasmp.com</div>
 </div>
 
 <script>
 (function () {
-  var HOST = "coffeeaerosmp.duckdns.org";
+  var HOST = "play.ccasmp.com";
   function paint(state, colour, players) {
     var s = document.getElementById("aero-state");
     var p = document.getElementById("aero-players");
@@ -45,18 +45,17 @@ Live, straight from the server. This updates every 30 seconds while the page is 
 })();
 </script>
 
-> [!success] Season 3 opens Tuesday 7 October 2026, 18:30 IST
-> A fresh world with a new spawn. Until the doors open the server shows as online but
-> **whitelisted** — that's the final testing, not a problem on your side.
-> Premium and offline (non-premium) accounts can both join, through the same address.
+> [!success] Season 3 is running
+> It opened on 7 October 2026. Premium and offline (non-premium) accounts can both join,
+> through the same address.
 
 ## Season 3 at a glance
 
 | | |
 |---|---|
-| **Pack version** | **3.0.2** — older 3.0.x installs update themselves from the title screen |
-| **Join address** | `coffeeaerosmp.duckdns.org` (or the **Join** button in the pack's main menu) |
-| **The Nether** | Opens **Wednesday 8 October, 18:30 IST** — 24 hours after launch |
+| **Pack version** | **3.7.2**. Older Season 3 installs update themselves from the title screen |
+| **Join address** | `play.ccasmp.com` (or the **Join** button in the pack's main menu) |
+| **The Nether** | Open |
 | **The End** | Locked for now. When it opens, the dragon island can never be claimed |
 | **Land claims** | 5 chunks to start, +2 for every level you reach |
 | **Levels** | Earned from advancements and your **Season 3** playtime |
