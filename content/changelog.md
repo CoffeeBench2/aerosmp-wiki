@@ -11,6 +11,13 @@ This page is the highlights — the changes that actually alter how you play.
 
 ---
 
+## Server update — 25 December 2026
+
+No new download needed.
+
+- **`/ticket` opens a window**: pick bug report, suggestion or help from staff, then write
+  your message. Staff answer by `/mail`. See [[commands]]
+
 ## 3.3.0 — 13 November 2026
 
 - **[[radio|Aero Radio]] is live**: radios and portable radios with five stations,
