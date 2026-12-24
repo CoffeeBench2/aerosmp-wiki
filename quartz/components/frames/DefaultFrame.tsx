@@ -24,6 +24,9 @@ export const DefaultFrame: PageFrame = {
     return (
       <>
         <div class="left sidebar">
+          <a class="main-site" href="https://ccasmp.com/">
+            &larr; Main site
+          </a>
           {left.map((BodyComponent) => (
             <BodyComponent {...componentData} />
           ))}

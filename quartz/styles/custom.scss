@@ -99,6 +99,28 @@ article img[src$="logo.png"] {
   filter: drop-shadow(0 6px 22px rgba(var(--aero-blue), 0.35));
 }
 
+// ── Way back to ccasmp.com, on every page ────────────────────────────────────
+
+.main-site {
+  align-self: flex-start;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--secondary);
+  border-radius: 6px;
+  color: var(--secondary);
+  font-weight: 600;
+  white-space: nowrap;
+
+  &:hover {
+    background: var(--secondary);
+    color: var(--light);
+  }
+
+  @media (max-width: 800px) {
+    align-self: center;
+    margin-right: 0.8rem;
+  }
+}
+
 // ── Small refinements ────────────────────────────────────────────────────────
 
 article a:hover {
