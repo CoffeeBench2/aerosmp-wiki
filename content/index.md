@@ -13,10 +13,10 @@ title: Coffee's Aero SMP Wiki
 Premium **and** offline players are both welcome — one address, everyone gets in.
 
 ```
-coffeeaerosmp.duckdns.org
+play.ccasmp.com
 ```
 
-**[Live server status →](status)** · **[Join the Discord →](https://discord.gg/AnFUh5vTz6)** · **[Shop →](https://coffeebench2.github.io/aero-store/)**
+**[Live server status →](status)** · **[Join the Discord →](https://discord.gg/AnFUh5vTz6)** · **[Shop →](https://shop.ccasmp.com/)**
 
 > [!success] New in 3.3.0: Aero Radio
 > Radios are live with five stations: Lofi, Christmas, Mall, Chill Pop and song requests.

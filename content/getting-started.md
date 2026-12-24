@@ -6,7 +6,7 @@ title: Getting Started
 
 ## 1. Install the pack
 
-The current pack is **Season 3 — version 3.0.2**. There are two ways in.
+The current pack is **Season 3, version 3.7.2**. There are two ways in.
 
 ### Modrinth (recommended)
 
@@ -20,10 +20,8 @@ Launcher, ATLauncher, or any launcher that accepts an `.mrpack`.
 
 ### CurseForge
 
-The Season 3 pack for the CurseForge app is waiting on CurseForge's review. Until it's
-listed, **grab the CurseForge pack from our [Discord](https://discord.gg/AnFUh5vTz6)**
-and import it: CurseForge app → *Create Custom Profile* → *Import* → choose the zip.
-It's self-contained and keeps itself up to date like the Modrinth version.
+Search for **Coffees Create Aeronautics SMP** in the CurseForge app and install it.
+It keeps itself up to date like the Modrinth version.
 
 ## 2. Give it the right amount of RAM
 
@@ -44,7 +42,7 @@ your machine can spare. Come back down. More on this in **[[performance]]**.
 Press **Join** on the pack's main menu, or add the server:
 
 ```
-coffeeaerosmp.duckdns.org
+play.ccasmp.com
 ```
 
 No port needed.

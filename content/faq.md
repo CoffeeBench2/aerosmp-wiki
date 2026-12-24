@@ -56,7 +56,7 @@ someone else's claim while flying well above their build. See [[claims]].
 
 ## When can I go to the Nether? The End?
 
-**The Nether opens Wednesday 8 October at 18:30 IST** — 24 hours after launch.
+**The Nether is open.**
 **The End is closed** for now. When it opens, the dragon's island can never be claimed.
 
 ## How do levels work now?
