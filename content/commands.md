@@ -75,8 +75,15 @@ You have **3 minutes** to log in before being kicked. Just reconnect if it happe
 
 | Command | What it does | Limit |
 |---|---|---|
-| `/ticket <message>` | Send staff a ticket with your location. Replies arrive by mail | 2 a day |
+| `/ticket` | Opens a window: bug report, suggestion, help from staff, or your own tickets | 2 a day |
+| `/ticket bug <message>` | Report a bug without the window | counts too |
+| `/ticket suggest <message>` | Send an idea without the window | counts too |
+| `/ticket <message>` | Ask staff for help without the window | counts too |
 | `/ticket list` | Your tickets and their status | — |
+
+Only staff can read your ticket. It includes where you are standing, so send a bug report from
+the spot where it happened. Staff answer by `/mail`. Found a way to copy items? Tell us with
+`/ticket bug`, not in chat.
 
 ## Discord
 
